@@ -7,8 +7,6 @@ The first version of the terrain generator lived entirely inside `main.gd`. It d
 * Improve readability so `_ready()` only handles scene composition.  
 
 ## New Structure
-
-### Scripts
 * `TerrainGenerator.gd` handles terrain creation. It exposes parameters as `@export` variables, allowing them to be tweaked in the Inspector. It contains the noise setup, mesh construction, and vertex/index generation.  
 * `main.gd` is simplified. It only adds terrain, camera, and sunlight. It references the `TerrainGenerator` node and calls its `generate()` function.  
 
