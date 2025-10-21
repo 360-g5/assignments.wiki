@@ -1,5 +1,6 @@
 ## 1. Making a curve
 To start, I set a number of test points for the Curve3D of the Path3D node and displayed some debug sphere and line meshes.
+
 <img width="600" src="https://github.com/user-attachments/assets/7d1ae067-7b99-4d20-8cc1-eb259db2b16a" />
 
 
