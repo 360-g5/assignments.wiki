@@ -12,11 +12,11 @@ Invisible backwards triangles haunted me for some time.
 
 The few triangle meshes that faced the correct direction:
 
-<img width="500" src="https://github.com/user-attachments/assets/f9e7ed28-48b8-4781-879e-144d4a229766" /> 
+<img width="600" src="https://github.com/user-attachments/assets/f9e7ed28-48b8-4781-879e-144d4a229766" /> 
 
 And then with culling disabled so all the triangles are visible:
 
-<img width="500" src="https://github.com/user-attachments/assets/6bba8104-ebaa-430f-8054-7895d9bbbee0" /> 
+<img width="600" src="https://github.com/user-attachments/assets/6bba8104-ebaa-430f-8054-7895d9bbbee0" /> 
 
 After narrowing down what the problem was, I finally got the triangles all facing the same way! The track wasn't much to look at, but it was visible.
 
@@ -27,21 +27,21 @@ By adapting the code provided in Week 4 for the Splines example project, I was a
 
 Since the example project spline is not a closed loop, trying to use it without a way to connect the two ends led to some unexpected overlapping:
 
-<img width="500" src="https://github.com/user-attachments/assets/4d7686e5-2db5-4529-b476-db18c9b86a35" /> 
+<img width="600" src="https://github.com/user-attachments/assets/4d7686e5-2db5-4529-b476-db18c9b86a35" /> 
 
 After added a way to wrap up the loop:
 
-<img width="500" src="https://github.com/user-attachments/assets/9725a404-17c7-4b54-9859-f081286540b4" />
+<img width="600" src="https://github.com/user-attachments/assets/9725a404-17c7-4b54-9859-f081286540b4" />
 
 After turning off the debug meshes and changing the mesh colour, the track was really coming together.
 
-<img width="500" src="https://github.com/user-attachments/assets/6b3e4d9b-f786-47da-9f49-6f369e09d4d1" /> <img width="500" src="https://github.com/user-attachments/assets/d019898f-631e-49e4-8fc2-e74b1fdd97ef" />
+<img width="600" src="https://github.com/user-attachments/assets/6b3e4d9b-f786-47da-9f49-6f369e09d4d1" /> <img width="500" src="https://github.com/user-attachments/assets/d019898f-631e-49e4-8fc2-e74b1fdd97ef" />
 
 ## 4. Integrating Hilbert curve as part of layout
 After Aniket implemented the Hilbert space-filling curve in the project, we had all the tools we needed to move on from our little testing loops and start laying out the actual track. 
 
-<img width="500" src="https://github.com/user-attachments/assets/c7e6f739-3c7f-461f-b201-bd0c1b2d8ae1" />
-<img width="500" src="https://github.com/user-attachments/assets/85bcdd10-1ed1-48ad-abd0-8d9dcd2f229d" />
+<img width="600" src="https://github.com/user-attachments/assets/c7e6f739-3c7f-461f-b201-bd0c1b2d8ae1" />
+<img width="600" src="https://github.com/user-attachments/assets/85bcdd10-1ed1-48ad-abd0-8d9dcd2f229d" />
 
 After a few adjustments to the function that fits the Hilbert curve between two points on the base loop, I was able to shift, scale, and rotate the Hilbert curve easily. After some fine-tuning of the base control point positions, it was done.
 
