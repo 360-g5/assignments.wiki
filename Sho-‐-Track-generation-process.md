@@ -35,7 +35,8 @@ After added a way to wrap up the loop:
 
 After turning off the debug meshes and changing the mesh colour, the track was really coming together.
 
-<img width="600" src="https://github.com/user-attachments/assets/6b3e4d9b-f786-47da-9f49-6f369e09d4d1" /> <img width="500" src="https://github.com/user-attachments/assets/d019898f-631e-49e4-8fc2-e74b1fdd97ef" />
+<img width="600" src="https://github.com/user-attachments/assets/6b3e4d9b-f786-47da-9f49-6f369e09d4d1" /> 
+<img width="600" src="https://github.com/user-attachments/assets/d019898f-631e-49e4-8fc2-e74b1fdd97ef" />
 
 ## 4. Integrating Hilbert curve as part of layout
 After Aniket implemented the Hilbert space-filling curve in the project, we had all the tools we needed to move on from our little testing loops and start laying out the actual track. 
