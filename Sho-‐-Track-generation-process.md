@@ -10,9 +10,13 @@ It was time to try to generate meshes from the curve points! Freya Holmer's [Uni
 
 Invisible backwards triangles haunted me for some time.
 
-<img width="500" src="https://github.com/user-attachments/assets/f9e7ed28-48b8-4781-879e-144d4a229766" /> <img width="500" src="https://github.com/user-attachments/assets/6bba8104-ebaa-430f-8054-7895d9bbbee0" /> 
+The few triangle meshes that faced the correct direction:
 
-Above on the left, you can see the few triangle meshes that faced the correct direction, and then on the right, with culling disabled so all the triangles are visible.
+<img width="500" src="https://github.com/user-attachments/assets/f9e7ed28-48b8-4781-879e-144d4a229766" /> 
+
+And then with culling disabled so all the triangles are visible:
+
+<img width="500" src="https://github.com/user-attachments/assets/6bba8104-ebaa-430f-8054-7895d9bbbee0" /> 
 
 After narrowing down what the problem was, I finally got the triangles all facing the same way! The track wasn't much to look at, but it was visible.
 
@@ -21,9 +25,13 @@ After narrowing down what the problem was, I finally got the triangles all facin
 ## 3. Adding splines
 By adapting the code provided in Week 4 for the Splines example project, I was able to makes splines from the control points during the track mesh generation process. 
 
-<img width="500" src="https://github.com/user-attachments/assets/4d7686e5-2db5-4529-b476-db18c9b86a35" /> <img width="500" src="https://github.com/user-attachments/assets/9725a404-17c7-4b54-9859-f081286540b4" />
+Since the example project spline is not a closed loop, trying to use it without a way to connect the two ends led to some unexpected overlapping:
 
-Since the example project spline is not a closed loop, trying to use it without a way to connect the two ends led to some unexpected overlapping (above left), so I added a way to wrap up the loop (above right).
+<img width="500" src="https://github.com/user-attachments/assets/4d7686e5-2db5-4529-b476-db18c9b86a35" /> 
+
+After added a way to wrap up the loop:
+
+<img width="500" src="https://github.com/user-attachments/assets/9725a404-17c7-4b54-9859-f081286540b4" />
 
 After turning off the debug meshes and changing the mesh colour, the track was really coming together.
 
